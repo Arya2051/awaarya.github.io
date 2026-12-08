@@ -1,18 +1,23 @@
 body {
     margin: 0;
     font-family: "Century Gothic", sans-serif;
-    background-color: #c3e5fc;
-    color: #4bc3ff;
+    background-color: #676e72;
+    color: #3dbcfc;
 }
 
 /* ---------- NAVBAR ---------- */
+.poop {
+    display: flex;
+    padding: 5px;
+    padding: 10px;
+}
 
 .profile-container {
     align-items: center;
     display: flex;
     flex-direction: column;
-    padding: 5px;
-    padding-top: 50px;
+    padding-top: 20px;
+    background-color: #caeaff;
 }
 
 #profilepic img {
@@ -31,7 +36,7 @@ body {
 }
 
 #profiletext {
-    margin: 0;
+    padding-top: 0px;
     text-align: center;
 }
 
